@@ -33,6 +33,8 @@ Nossas soluções internas são arquitetadas e mantidas utilizando as seguintes 
 
 ---
 
+🌐 **[Acesse o nosso site oficial](https://www.leacontabil.com.br/)**
+
 <br>
 <p align="center">
   <i>Inovação desenvolvida pela equipe de Tecnologia da L&A Contabilidade.</i>
